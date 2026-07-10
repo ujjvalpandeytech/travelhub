@@ -6,6 +6,7 @@ import Hotels from "../pages/Hotels";
 import  Favorites  from "../pages/Favorites";
 import HotelDetails from "../pages/HotelDetails";
 import  NotFound  from "../pages/NotFound";
+import About from "../pages/About"
 
 const AppRoutes = () => {
   return (
@@ -15,6 +16,7 @@ const AppRoutes = () => {
       <Route path="/hotels" element={<Hotels />} />
       <Route path="/favorites" element={<Favorites />} />
       <Route path="/hotel/:id" element={<HotelDetails />} />
+      <Route path="/about" element={<About />} />
       <Route path="*" element={<NotFound />} />
     </Routes>
   );
