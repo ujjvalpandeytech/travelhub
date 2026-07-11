@@ -91,7 +91,7 @@ src/
 
 Clone the repository
 
-git clone https://github.com/yourusername/travelhub.git
+git clone https://github.com/ujjvalpandeytech/travelhub.git
 Go to project folder
 
 cd travelhub
